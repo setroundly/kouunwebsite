@@ -169,15 +169,13 @@ img {
   display: grid;
   grid-template-columns: minmax(0, 52%) minmax(0, 48%);
   overflow: hidden;
-  background: var(--navy);
+  background:
+    url("/assets/images/hero-main.webp") center 8% / 120% auto no-repeat,
+    var(--navy);
 }
 
 .hero-photo {
   min-height: 440px;
-  background-image: url("/assets/images/hero-main.webp");
-  background-repeat: no-repeat;
-  background-position: left center;
-  background-size: cover;
 }
 
 .hero-message {
@@ -186,9 +184,7 @@ img {
   display: flex;
   align-items: center;
   color: var(--white);
-  background:
-    linear-gradient(118deg, rgba(13, 108, 174, 0.96), rgba(4, 45, 85, 0.98)),
-    var(--navy);
+  background: linear-gradient(112deg, rgba(0, 86, 153, 0.9), rgba(4, 29, 56, 0.94));
 }
 
 .hero-message::before,
@@ -739,12 +735,12 @@ img {
   .hero {
     min-height: auto;
     display: block;
+    background-position: center top;
+    background-size: auto 100%;
   }
 
   .hero-photo {
     min-height: 240px;
-    background-position: 16% center;
-    background-size: auto 100%;
   }
 
   .hero-message {
