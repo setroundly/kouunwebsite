@@ -174,7 +174,7 @@ img {
 
 .hero-photo {
   min-height: 440px;
-  background-image: url("assets/images/hero-construction.webp");
+  background-image: url("/assets/images/hero-construction.webp");
   background-repeat: no-repeat;
   background-position: left center;
   background-size: cover;
@@ -471,7 +471,7 @@ img {
   min-height: 210px;
   background:
     linear-gradient(90deg, var(--navy-dark) 0%, transparent 40%),
-    url("assets/images/members.webp") 42% center / auto 100% no-repeat;
+    url("/assets/images/members.webp") 42% center / auto 100% no-repeat;
 }
 
 .office-card {

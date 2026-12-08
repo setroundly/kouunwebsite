@@ -5,13 +5,13 @@ const newsItems = [
     date: "2016-08-22",
     label: "2016年8月22日",
     title: "建設業許可に解体工事業を追加取得",
-    href: "http://kouun.co.jp/news/20160822.html",
+    href: "/news/20160822.html",
   },
   {
     date: "2015-04-01",
     label: "2015年4月1日",
     title: "株式会社千葉工運　吸収合併のお知らせ",
-    href: "http://kouun.co.jp/news/20150401.html",
+    href: "/news/20150401.html",
   },
   {
     date: "2014-12-28",
