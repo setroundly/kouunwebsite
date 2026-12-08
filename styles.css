@@ -187,7 +187,8 @@ img {
   align-items: center;
   color: var(--white);
   background:
-    linear-gradient(118deg, rgba(13, 108, 174, 0.96), rgba(4, 45, 85, 0.98)),
+    linear-gradient(118deg, rgba(0, 104, 183, 0.9), rgba(4, 35, 67, 0.88)),
+    url("/assets/images/hero-main.webp") right center / auto 100% no-repeat,
     var(--navy);
 }
 
